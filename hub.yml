@@ -35,6 +35,10 @@ services:
     url: https://homelab-k3s-mcp.llkm.nl
     repo: homelab-k3s-mcp
     description: MCP 엔드포인트
+  - name: venture-loop
+    url: https://venture-loop.llkm.nl
+    repo: venture-loop
+    description: 운영 화면 (Authelia 로그인)
 
 pages:
   - repo: plugin-marketplace
