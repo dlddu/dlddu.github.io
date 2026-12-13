@@ -44,3 +44,5 @@ repos:
   - infrastructure
   - flux-cd
   - flux-cd-apps
+  - venture-loop
+  - venture-experiments
